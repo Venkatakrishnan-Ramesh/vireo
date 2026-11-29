@@ -35,7 +35,7 @@ baseline, not a vibe.
 ## Quickstart
 
 ```bash
-git clone https://github.com/USER/vireo
+git clone https://github.com/Venkatakrishnan-Ramesh/vireo
 cd vireo
 make test      # builds + runs the oracle test (exact-match + RAM budget)
 make bench     # streams a 200k-token context, prints the headline numbers
